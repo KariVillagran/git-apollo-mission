@@ -1,3 +1,8 @@
+> **📚 Teaching Material — Duoc UC (Archived)**  
+> Hands-on CI/CD and GitHub Actions lab created for university Software Engineering courses by **Ana Villagrán Ibarra**. Kept public and archived as a reference for students.
+
+---
+
 # 🚀 Apollo CI/CD Quest
 
 Bienvenido/a a tu misión especial de CI/CD inspirada en el Programa Apollo. Tu tarea es construir correctamente el pipeline que permite ejecutar los pasos de una misión lunar… y al final, si lo logras, recibirás un **mensaje secreto enviado desde la Luna**.
